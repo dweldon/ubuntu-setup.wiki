@@ -15,6 +15,7 @@ language-vue \
 linter \
 linter-coffeelint \
 linter-eslint \
+linter-shellcheck \
 linter-ui-default \
 minimap \
 script-runner \
