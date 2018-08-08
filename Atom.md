@@ -47,6 +47,18 @@ toggle-quotes
   "linter-eslint":
     fixOnSave: true
     lintHtmlFiles: true
+    scopes: [
+      "source.js"
+      "source.jsx"
+      "source.js.jsx"
+      "source.babel"
+      "source.js-semanticsource.js"
+      "source.jsx"
+      "source.js.jsx"
+      "source.babel"
+      "source.js-semantic"
+      "text.html.vue"
+    ]
   "linter-ui-default":
     showPanel: true
   "toggle-quotes":
